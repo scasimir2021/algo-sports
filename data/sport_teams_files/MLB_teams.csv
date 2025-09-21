@@ -1,0 +1,31 @@
+Team ID,Name,Abbreviation,Location,Sport
+mlb_ari,Arizona Diamondbacks,ARI,Arizona,mlb
+mlb_ath,Athletics,ATH,Athletics,mlb
+mlb_atl,Atlanta Braves,ATL,Atlanta,mlb
+mlb_bal,Baltimore Orioles,BAL,Baltimore,mlb
+mlb_bos,Boston Red Sox,BOS,Boston,mlb
+mlb_chc,Chicago Cubs,CHC,Chicago,mlb
+mlb_chw,Chicago White Sox,CHW,Chicago,mlb
+mlb_cin,Cincinnati Reds,CIN,Cincinnati,mlb
+mlb_cle,Cleveland Guardians,CLE,Cleveland,mlb
+mlb_col,Colorado Rockies,COL,Colorado,mlb
+mlb_det,Detroit Tigers,DET,Detroit,mlb
+mlb_hou,Houston Astros,HOU,Houston,mlb
+mlb_kc,Kansas City Royals,KC,Kansas City,mlb
+mlb_laa,Los Angeles Angels,LAA,Los Angeles,mlb
+mlb_lad,Los Angeles Dodgers,LAD,Los Angeles,mlb
+mlb_mia,Miami Marlins,MIA,Miami,mlb
+mlb_mil,Milwaukee Brewers,MIL,Milwaukee,mlb
+mlb_min,Minnesota Twins,MIN,Minnesota,mlb
+mlb_nym,New York Mets,NYM,New York,mlb
+mlb_nyy,New York Yankees,NYY,New York,mlb
+mlb_phi,Philadelphia Phillies,PHI,Philadelphia,mlb
+mlb_pit,Pittsburgh Pirates,PIT,Pittsburgh,mlb
+mlb_sd,San Diego Padres,SD,San Diego,mlb
+mlb_sf,San Francisco Giants,SF,San Francisco,mlb
+mlb_sea,Seattle Mariners,SEA,Seattle,mlb
+mlb_stl,St. Louis Cardinals,STL,St. Louis,mlb
+mlb_tb,Tampa Bay Rays,TB,Tampa Bay,mlb
+mlb_tex,Texas Rangers,TEX,Texas,mlb
+mlb_tor,Toronto Blue Jays,TOR,Toronto,mlb
+mlb_wsh,Washington Nationals,WSH,Washington,mlb

@@ -1,0 +1,15 @@
+selenium==4.25.0
+webdriver-manager==4.0.2
+beautifulsoup4==4.12.3
+lxml==5.2.1
+pytz
+duckdb
+#sqlite is already included in standard py library since 2.5
+pandas
+numpy
+
+
+# Duck DB is required as the DB. You are able to install using DuckDB docs and install via Windows, 
+# or specific language and platform. 
+# (This is being built in windows, a multi-language architecture will have access to it, so im going with the Windows install implementation)
+# however, it should look something like this for the python-only implementation (pip install duckdb)
